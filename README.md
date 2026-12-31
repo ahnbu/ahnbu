@@ -7,7 +7,7 @@ Designing practical systems and visual tools that bridge non-developers with AI.
 - **Hands-on AI Builder**: Claude Code Max power user (8,100+ commits, 5,900+ AI agent sessions)
 - **AI Training & Workshops**: 66 corporate & public sessions (~1,600 participants)
 - **Track Record**: 15+ years in strategy & consulting (ex-PlayD, KPMG) · Invited speaker at National Assembly Futures Institute (2025)
-- **Community & Reach**: 2,331 followers · 1.6M impressions across LinkedIn and Threads
+- **Community & Reach**: 2,335 followers · 1.6M impressions across LinkedIn and Threads
 <!-- metrics-en:end -->
 
 - **Featured Open-Source Tools**:
@@ -33,7 +33,7 @@ AI로 일하는 방식과 구조를 바꿉니다.
 - **실무 강의**: 기업·기관 강의 누적 66회 · 수강생 약 1,600명 · 강의 만족도 4.91 / 5.0 (다우기술, 한국생산성본부, 청년취업사관학교, 경기도공익활동지원센터 등)
 - **공신력**: 국회미래연구원 AI 전문가 간담회 발제 (2025)
 - **경력**: 15년+ 기획·컨설팅 · ex-네이버계열사 기획실장 · 삼정KPMG 컨설턴트
-- **SNS 채널**: 팔로워 2,331명 (LinkedIn 1,497 · Threads 550 · Facebook 284) · 누적 조회 164.4만 회
+- **SNS 채널**: 팔로워 2,335명 (LinkedIn 1,500 · Threads 551 · Facebook 284) · 누적 조회 164.4만 회
 <!-- metrics:end -->
 
 ---
